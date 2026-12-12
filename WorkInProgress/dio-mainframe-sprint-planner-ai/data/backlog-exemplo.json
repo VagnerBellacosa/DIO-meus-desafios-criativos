@@ -1,0 +1,158 @@
+{
+  "cenario": "fictício",
+  "capacidade_sp": 40,
+  "duracao_dias_uteis": 10,
+  "inicio_sprint": "2026-12-14",
+  "fim_sprint": "2026-12-25",
+  "dependencias_concluidas": [],
+  "itens": [
+    {
+      "id": "MF001",
+      "titulo": "ABEND S0C7 interrompe fechamento contábil em produção",
+      "descricao": "ABEND S0C7 interrompe fechamento contábil em produção",
+      "estimativa_sp": 8,
+      "solicitante": "Operações",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "ABEND S0C7 interrompe fechamento contábil em produção",
+      "criterios_aceitacao": "Fechamento concluído e totais conciliados",
+      "dependencias": []
+    },
+    {
+      "id": "MF002",
+      "titulo": "RACF permite acesso não autorizado a dados críticos",
+      "descricao": "RACF permite acesso não autorizado a dados críticos",
+      "estimativa_sp": 5,
+      "solicitante": "Segurança",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "RACF permite acesso não autorizado a dados críticos",
+      "criterios_aceitacao": "Acesso indevido negado; autorizado preservado",
+      "dependencias": []
+    },
+    {
+      "id": "MF003",
+      "titulo": "Relatório regulatório obrigatório com prazo 18/12",
+      "descricao": "Relatório regulatório obrigatório com prazo 18/12",
+      "estimativa_sp": 8,
+      "solicitante": "Compliance",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": "2026-12-18",
+      "evidencia_impacto": "Relatório regulatório obrigatório com prazo 18/12",
+      "criterios_aceitacao": "Relatório validado no novo leiaute",
+      "dependencias": [
+        "MF012"
+      ]
+    },
+    {
+      "id": "MF004",
+      "titulo": "SQL Db2 atrasa batch, com contorno manual",
+      "descricao": "SQL Db2 atrasa batch, com contorno manual",
+      "estimativa_sp": 5,
+      "solicitante": "Operações",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "SQL Db2 atrasa batch, com contorno manual",
+      "criterios_aceitacao": "Batch dentro da janela acordada",
+      "dependencias": []
+    },
+    {
+      "id": "MF005",
+      "titulo": "Extrato bancário solicitado para evolução futura",
+      "descricao": "Extrato bancário solicitado para evolução futura",
+      "estimativa_sp": 13,
+      "solicitante": "Produto",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Extrato bancário solicitado para evolução futura",
+      "criterios_aceitacao": "Extrato consistente com lançamentos",
+      "dependencias": []
+    },
+    {
+      "id": "MF006",
+      "titulo": "Refatoração preventiva de módulo COBOL localizado",
+      "descricao": "Refatoração preventiva de módulo COBOL localizado",
+      "estimativa_sp": 8,
+      "solicitante": "Engenharia",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Refatoração preventiva de módulo COBOL localizado",
+      "criterios_aceitacao": "Regressão sem diferenças funcionais",
+      "dependencias": []
+    },
+    {
+      "id": "MF007",
+      "titulo": "Automatizar regressão de operações críticas, reduzindo risco de falhas",
+      "descricao": "Automatizar regressão de operações críticas, reduzindo risco de falhas",
+      "estimativa_sp": 5,
+      "solicitante": "QA",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Automatizar regressão de operações críticas, reduzindo risco de falhas",
+      "criterios_aceitacao": "Cenários de duplicidade automatizados e aprovados",
+      "dependencias": [
+        "MF010"
+      ]
+    },
+    {
+      "id": "MF008",
+      "titulo": "Documentar rotina JCL de baixo impacto",
+      "descricao": "Documentar rotina JCL de baixo impacto",
+      "estimativa_sp": 3,
+      "solicitante": "Operações",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Documentar rotina JCL de baixo impacto",
+      "criterios_aceitacao": "Procedimento revisado",
+      "dependencias": []
+    },
+    {
+      "id": "MF009",
+      "titulo": "Modernizar interface CICS sem indisponibilidade atual",
+      "descricao": "Modernizar interface CICS sem indisponibilidade atual",
+      "estimativa_sp": 35,
+      "solicitante": "Engenharia",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Modernizar interface CICS sem indisponibilidade atual",
+      "criterios_aceitacao": "Fluxos equivalentes homologados",
+      "dependencias": []
+    },
+    {
+      "id": "MF010",
+      "titulo": "Duplicidade de débitos em produção compromete integridade financeira",
+      "descricao": "Duplicidade de débitos em produção compromete integridade financeira",
+      "estimativa_sp": 8,
+      "solicitante": "Produto",
+      "data_solicitacao": "2026-12-09",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Duplicidade de débitos em produção compromete integridade financeira",
+      "criterios_aceitacao": "Reprocessamento não gera débitos duplicados",
+      "dependencias": []
+    },
+    {
+      "id": "MF011",
+      "titulo": "Melhorar monitoramento batch, reduzindo trabalho manual",
+      "descricao": "Melhorar monitoramento batch, reduzindo trabalho manual",
+      "estimativa_sp": null,
+      "solicitante": "Operações",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Melhorar monitoramento batch, reduzindo trabalho manual",
+      "criterios_aceitacao": "Alertas gerados e validados",
+      "dependencias": []
+    },
+    {
+      "id": "MF012",
+      "titulo": "Atualizar copybook necessário ao relatório MF003",
+      "descricao": "Atualizar copybook necessário ao relatório MF003",
+      "estimativa_sp": 3,
+      "solicitante": "Engenharia",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Atualizar copybook necessário ao relatório MF003",
+      "criterios_aceitacao": "Leiaute compatível e compilação validada",
+      "dependencias": []
+    }
+  ]
+}

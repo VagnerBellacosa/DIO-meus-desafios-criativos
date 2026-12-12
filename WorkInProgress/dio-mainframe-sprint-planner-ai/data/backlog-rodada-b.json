@@ -1,0 +1,134 @@
+{
+  "cenario": "fictício",
+  "capacidade_sp": 40,
+  "duracao_dias_uteis": 10,
+  "inicio_sprint": "2026-12-14",
+  "fim_sprint": "2026-12-25",
+  "dependencias_concluidas": [],
+  "itens": [
+    {
+      "id": "R01",
+      "titulo": "CICS indisponível em produção",
+      "descricao": "CICS indisponível em produção",
+      "estimativa_sp": 13,
+      "solicitante": "Operações",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "CICS indisponível em produção",
+      "criterios_aceitacao": "Transações críticas restabelecidas",
+      "dependencias": []
+    },
+    {
+      "id": "R02",
+      "titulo": "Vulnerabilidade RACF crítica",
+      "descricao": "Vulnerabilidade RACF crítica",
+      "estimativa_sp": 8,
+      "solicitante": "Segurança",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Vulnerabilidade RACF crítica",
+      "criterios_aceitacao": "Acesso indevido bloqueado",
+      "dependencias": []
+    },
+    {
+      "id": "R03",
+      "titulo": "Relatório obrigatório até 18/12",
+      "descricao": "Relatório obrigatório até 18/12",
+      "estimativa_sp": 8,
+      "solicitante": "Compliance",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": "2026-12-18",
+      "evidencia_impacto": "Relatório obrigatório até 18/12",
+      "criterios_aceitacao": "Relatório homologado",
+      "dependencias": [
+        "R04"
+      ]
+    },
+    {
+      "id": "R04",
+      "titulo": "Alteração localizada de copybook para R03",
+      "descricao": "Alteração localizada de copybook para R03",
+      "estimativa_sp": 13,
+      "solicitante": "Engenharia",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Alteração localizada de copybook para R03",
+      "criterios_aceitacao": "Leiaute validado",
+      "dependencias": []
+    },
+    {
+      "id": "R05",
+      "titulo": "SQL degrada janela batch com contorno",
+      "descricao": "SQL degrada janela batch com contorno",
+      "estimativa_sp": 5,
+      "solicitante": "Operações",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "SQL degrada janela batch com contorno",
+      "criterios_aceitacao": "Janela acordada atendida",
+      "dependencias": []
+    },
+    {
+      "id": "R06",
+      "titulo": "Modernização CICS opcional",
+      "descricao": "Modernização CICS opcional",
+      "estimativa_sp": 35,
+      "solicitante": "Engenharia",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Modernização CICS opcional",
+      "criterios_aceitacao": "Fluxos homologados",
+      "dependencias": []
+    },
+    {
+      "id": "R07",
+      "titulo": "Automação de regressão crítica",
+      "descricao": "Automação de regressão crítica",
+      "estimativa_sp": 5,
+      "solicitante": "QA",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Automação de regressão crítica",
+      "criterios_aceitacao": "Testes aprovados",
+      "dependencias": [
+        "R01"
+      ]
+    },
+    {
+      "id": "R08",
+      "titulo": "Documentação de rotina JCL localizada",
+      "descricao": "Documentação de rotina JCL localizada",
+      "estimativa_sp": 3,
+      "solicitante": "Operações",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Documentação de rotina JCL localizada",
+      "criterios_aceitacao": "Revisão concluída",
+      "dependencias": []
+    },
+    {
+      "id": "R09",
+      "titulo": "Automação de monitoramento reduz trabalho manual",
+      "descricao": "Automação de monitoramento reduz trabalho manual",
+      "estimativa_sp": null,
+      "solicitante": "Operações",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Automação de monitoramento reduz trabalho manual",
+      "criterios_aceitacao": "Alertas validados",
+      "dependencias": []
+    },
+    {
+      "id": "R10",
+      "titulo": "Melhoria opcional localizada de interface",
+      "descricao": "Melhoria opcional localizada de interface",
+      "estimativa_sp": 3,
+      "solicitante": "Produto",
+      "data_solicitacao": "2026-12-10",
+      "prazo_obrigatorio": null,
+      "evidencia_impacto": "Melhoria opcional localizada de interface",
+      "criterios_aceitacao": "Interface homologada",
+      "dependencias": []
+    }
+  ]
+}

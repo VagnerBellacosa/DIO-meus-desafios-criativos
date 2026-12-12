@@ -1,0 +1,11 @@
+id,titulo,descricao,estimativa_sp,solicitante,data_solicitacao,prazo_obrigatorio,evidencia_impacto,criterios_aceitacao,dependencias
+R01,CICS indisponível em produção,CICS indisponível em produção,13,Operações,2026-12-10,,CICS indisponível em produção,Transações críticas restabelecidas,[]
+R02,Vulnerabilidade RACF crítica,Vulnerabilidade RACF crítica,8,Segurança,2026-12-10,,Vulnerabilidade RACF crítica,Acesso indevido bloqueado,[]
+R03,Relatório obrigatório até 18/12,Relatório obrigatório até 18/12,8,Compliance,2026-12-10,2026-12-18,Relatório obrigatório até 18/12,Relatório homologado,"[""R04""]"
+R04,Alteração localizada de copybook para R03,Alteração localizada de copybook para R03,13,Engenharia,2026-12-10,,Alteração localizada de copybook para R03,Leiaute validado,[]
+R05,SQL degrada janela batch com contorno,SQL degrada janela batch com contorno,5,Operações,2026-12-10,,SQL degrada janela batch com contorno,Janela acordada atendida,[]
+R06,Modernização CICS opcional,Modernização CICS opcional,35,Engenharia,2026-12-10,,Modernização CICS opcional,Fluxos homologados,[]
+R07,Automação de regressão crítica,Automação de regressão crítica,5,QA,2026-12-10,,Automação de regressão crítica,Testes aprovados,"[""R01""]"
+R08,Documentação de rotina JCL localizada,Documentação de rotina JCL localizada,3,Operações,2026-12-10,,Documentação de rotina JCL localizada,Revisão concluída,[]
+R09,Automação de monitoramento reduz trabalho manual,Automação de monitoramento reduz trabalho manual,,Operações,2026-12-10,,Automação de monitoramento reduz trabalho manual,Alertas validados,[]
+R10,Melhoria opcional localizada de interface,Melhoria opcional localizada de interface,3,Produto,2026-12-10,,Melhoria opcional localizada de interface,Interface homologada,[]
